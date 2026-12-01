@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "flaring-methane-watch: Gas-flaring and methane-emission monitoring from VIIRS Nightfire and satellite detections: site clustering, volume estimation and policy compliance tracking"
+authors:
+  - family-names: Vittorio
+    given-names: Michele
+    affiliation: "Center for Analytics, University of New Haven"
+version: 0.1.0
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/micvittorio-unh/flaring-methane-watch"
+keywords: ["gas-flaring", "methane", "environmental-policy", "viirs", "oil-and-gas", "climate", "dbscan", "remote-sensing"]

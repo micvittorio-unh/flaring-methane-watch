@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flaring-methane-watch"
+version = "0.1.0"
+description = "Gas-flaring and methane-emission monitoring from VIIRS Nightfire and satellite detections: site clustering, volume estimation and policy compliance tracking"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Michele Vittorio"}]
+requires-python = ">=3.10"
+keywords = ["gas-flaring", "methane", "environmental-policy", "viirs", "oil-and-gas", "climate", "dbscan", "remote-sensing"]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+  "matplotlib>=3.7"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+geo = [
+  "geopandas>=0.14"
+]
+
+[project.urls]
+Homepage = "https://github.com/micvittorio-unh/flaring-methane-watch"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
