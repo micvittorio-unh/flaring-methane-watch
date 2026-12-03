@@ -25,7 +25,7 @@ geo = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/micvittorio-unh/flaring-methane-watch"
+Homepage = "https://github.com/mvittorio-dev/flaring-methane-watch"
 
 [tool.setuptools.packages.find]
 where = ["src"]

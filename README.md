@@ -2,7 +2,7 @@
 
 **Satellite-based monitoring of oil and gas flaring: classify VIIRS Nightfire detections, build a persistent flare-site catalogue, estimate flared volume, CO₂ and methane slip, and track compliance with routine-flaring policies.**
 
-![CI](https://github.com/micvittorio-unh/flaring-methane-watch/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mvittorio-dev/flaring-methane-watch/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 ![demo](docs/figures/flaring.png)
@@ -61,4 +61,4 @@ Emission factors here are **screening defaults** from the literature. Calibrate 
 See [`CITATION.cff`](CITATION.cff). MIT-licensed.
 
 ---
-Developed by **Michele Vittorio**, Center for Analytics, University of New Haven.
+Developed by **Michele Vittorio**.
